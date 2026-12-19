@@ -1,0 +1,20 @@
+Sanjaya (sanjaya-probe)
+Copyright 2026 The Authors
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Third-party components
+----------------------
+
+AIMO Interpretability Challenge starter kit ("getting-started", https://aimo-interp.github.io/)
+  No file of the starter kit is redistributed in this release. The submission follows the
+  kit's documented interface and conventions: the `are_robust(model_id, reasoning_effort,
+  problems) -> list[bool]` entry point, per-model artifact files named with
+  `model_id.replace("/", "__")`, and offline model loading with `local_files_only=True`
+  (a few such idiomatic lines in solutions/sanjaya/solution.py match the kit's example
+  solutions). scripts/release_sanjaya.sh invokes the kit's scripts/build.py and
+  scripts/run_local.py from a separate checkout (SANJAYA_STARTER_KIT); obtain the kit from the
+  challenge organisers under its own terms.
+
+Models and datasets used by the scripts (downloaded at run time, not redistributed) are listed
+in README.md and data/README.md; each is subject to its own licence.

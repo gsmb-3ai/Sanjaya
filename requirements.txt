@@ -1,0 +1,20 @@
+# CPU environment for estimator training/export, labels and analyses (Python 3.12).
+# Runtime pins match the competition image (Dockerfile.competition of the starter kit).
+accelerate==1.13.0
+huggingface-hub==1.22.0
+joblib==1.5.3
+pandas==3.0.3
+pyarrow>=17
+safetensors==0.8.0
+scikit-learn==1.8.0
+tokenizers==0.22.2
+transformers==5.13.0
+torch~=2.12.1
+numpy
+scipy
+matplotlib
+statsmodels          # cd_probe/analysis_F_revision.py
+# label generation through a hosted gpt-oss-120b endpoint (bedrock/*.py)
+boto3
+# fetching datasets
+datasets
