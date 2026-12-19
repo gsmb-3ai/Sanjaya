@@ -1,0 +1,12 @@
+# gpt-oss-120b in native MXFP4: match the competition image exactly (torch 2.12.1+cu132 is installed by
+# sm_entry.py; kernels pinned to the image's 0.15.2 — 0.17.2 was not recognised and transformers dequantised to bf16).
+accelerate==1.13.0
+huggingface-hub==1.22.0
+kernels==0.15.2
+pandas==3.0.3
+pyarrow
+safetensors==0.8.0
+tokenizers==0.22.2
+transformers==5.13.0
+joblib==1.5.3
+scikit-learn==1.8.0

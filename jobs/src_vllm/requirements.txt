@@ -1,0 +1,4 @@
+# vLLM brings its own matching torch/transformers; isolated from the other job images.
+vllm
+pyarrow
+pandas

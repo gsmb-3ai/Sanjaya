@@ -1,0 +1,9 @@
+accelerate==1.13.0
+huggingface-hub==1.22.0
+joblib==1.5.3
+pandas==3.0.3
+pyarrow
+safetensors==0.8.0
+scikit-learn==1.8.0
+tokenizers==0.22.2
+transformers==5.13.0
